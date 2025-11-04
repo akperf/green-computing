@@ -4,113 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Green Computing</title>
-  <style>
-    /* --- GLOBAL STYLES --- */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      color: #1a1a1a;
-      background-color: #f8faf9;
-      scroll-behavior: smooth;
-      line-height: 1.6;
-    }
-
-    header {
-      background-color: #2e7d32;
-      color: white;
-      padding: 1.2rem 0;
-      text-align: center;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-    }
-
-    header h1 {
-      font-size: 2rem;
-      letter-spacing: 1px;
-    }
-
-    nav {
-      margin-top: 0.5rem;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 1rem;
-      font-weight: 500;
-      transition: color 0.3s ease;
-    }
-
-    nav a:hover {
-      color: #c8e6c9;
-    }
-
-    section {
-      max-width: 900px;
-      margin: 3rem auto;
-      padding: 0 1rem;
-    }
-
-    section h2 {
-      color: #2e7d32;
-      border-left: 5px solid #81c784;
-      padding-left: 10px;
-      margin-bottom: 1rem;
-      font-size: 1.8rem;
-    }
-
-    section p {
-      font-size: 1rem;
-      margin-bottom: 1rem;
-      text-align: justify;
-    }
-
-    .hero {
-      background: linear-gradient(to right, #e8f5e9, #c8e6c9);
-      padding: 4rem 1rem;
-      text-align: center;
-    }
-
-    .hero h1 {
-      color: #1b5e20;
-      font-size: 2.5rem;
-      margin-bottom: 1rem;
-    }
-
-    .hero p {
-      color: #2e7d32;
-      font-size: 1.2rem;
-      max-width: 700px;
-      margin: 0 auto;
-    }
-
-    footer {
-      background-color: #1b5e20;
-      color: white;
-      text-align: center;
-      padding: 1rem 0;
-      margin-top: 3rem;
-      font-size: 0.9rem;
-    }
-
-    /* Responsive design */
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 1.5rem;
-      }
-      .hero h1 {
-        font-size: 2rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header>
-    <h1>Green Computing</h1>
+    <h1 id="main-title">Green Computing</h1>
     <nav>
       <a href="#what">What It Is</a>
       <a href="#why">Why It Matters</a>
@@ -121,7 +19,8 @@
   </header>
 
   <div class="hero">
-    <h1>Towards a Sustainable Digital Future</h1>
+ <img src="images/green-computing.jpg" alt="Green computing concept">
+    <h1 style="color:#1b5e20;">Towards a Sustainable Digital Future</h1> <!-- Inline CSS applied here -->
     <p>
       Green computing is the practice of using computers and related resources
       in an environmentally responsible and energy-efficient way.
@@ -152,7 +51,6 @@
 
   <section id="practices">
     <h2>Green Computing Practices & Examples</h2>
-    <p>Some common strategies include:</p>
     <ul>
       <li>Using energy-efficient hardware and components.</li>
       <li>Virtualizing servers to reduce physical machine usage.</li>
@@ -161,14 +59,34 @@
       <li>Recycling and proper disposal of old electronic equipment.</li>
       <li>Encouraging remote work to reduce commuting emissions.</li>
     </ul>
+
+    <h3>Comparison Table</h3>
+    <table border="1">
+      <tr>
+        <th>Traditional Computing</th>
+        <th>Green Computing</th>
+      </tr>
+      <tr>
+        <td>High energy consumption</td>
+        <td>Energy-efficient components</td>
+      </tr>
+      <tr>
+        <td>Generates e-waste</td>
+        <td>Encourages recycling</td>
+      </tr>
+      <tr>
+        <td>Uses non-renewable resources</td>
+        <td>Prefers renewable energy</td>
+      </tr>
+      <tr>
+        <td>Short hardware lifespan</td>
+        <td>Longer hardware lifespan</td>
+      </tr>
+    </table>
   </section>
 
   <section id="benefits">
     <h2>Benefits of Green Computing</h2>
-    <p>
-      Adopting green computing brings many benefits to both organizations and
-      the environment:
-    </p>
     <ul>
       <li>Lower energy bills and operational costs.</li>
       <li>Extended lifespan of IT equipment.</li>
